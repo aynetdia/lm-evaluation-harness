@@ -4,7 +4,7 @@ task:
 - include_base_44_german_social_science
 - include_base_44_german_driving_license
 aggregate_metric_list:
-- metric: acc
+- metric: acc_norm
   weight_by_size: true
 metadata:
   version: 0.0

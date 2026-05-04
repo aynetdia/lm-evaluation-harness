@@ -5,7 +5,7 @@ task:
   - global_mmlu_full_de_social_sciences
   - global_mmlu_full_de_humanities
 aggregate_metric_list:
-  - metric: acc
+  - metric: acc_norm
     weight_by_size: True
 metadata:
   version: 0.0
