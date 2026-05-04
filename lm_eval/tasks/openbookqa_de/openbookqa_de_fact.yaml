@@ -1,5 +1,5 @@
 task: openbookqa_de_fact
-dataset_path: aynetdia/obqa_de
+dataset_path: Boldt/obqa_de
 dataset_name: default
 output_type: multiple_choice
 training_split: null

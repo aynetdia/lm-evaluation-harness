@@ -1,7 +1,7 @@
 tag:
   - lambada
 task: lambada_openai_de
-dataset_path: aynetdia/lambada_openai_de
+dataset_path: Boldt/lambada_openai_de
 dataset_name: default
 output_type: loglikelihood
 test_split: test

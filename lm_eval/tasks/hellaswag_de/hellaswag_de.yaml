@@ -1,7 +1,7 @@
 tag:
   - multiple_choice
 task: hellaswag_de
-dataset_path: aynetdia/hellaswag_de
+dataset_path: Boldt/hellaswag_de
 dataset_name: null
 output_type: multiple_choice
 validation_split: validation
